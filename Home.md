@@ -3,9 +3,11 @@
 ### General
 
 * [What is RiTa?](#)
-* [How to install RiTa?](#)
-* [Why is it called RiTa?](#)
+* [How do I install RiTa for ...?](http://rednoise.org/rita/quickstart.php)
 * [On what platform/language/environment can I use RiTa?](#)
+* [Why is it called RiTa?](#)
+
+<br>
 
 ### For Developers
 
