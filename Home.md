@@ -13,7 +13,7 @@
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
 * [How should I setup my development environment?](#)
 * [How do I run the tests?](#how-do-i-run-the-tests)
-* [How do I create a new release?](#how-do-i-create-a-new-release)
+* [How do I test a new release?](#how-do-i-test-a-new-release)
 
 -----------
 
@@ -86,4 +86,8 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 1. Select 'Run as' > 'Ant Build' to compile and run the tests in JUnit.
 #### How do I create a new release?
+pending
+
+#### How do I test a new release?
+
 pending
