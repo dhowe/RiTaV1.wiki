@@ -41,7 +41,14 @@ The name comes from the old Norse, meaning to mark, scratch, or scribble.
 1. Press Next to proceed with the default master branch or (optionally) configure the project directory.
 1. Press Next and select 'Import existing projects' to finish.
 1. Right click on 'pom.xml' from RiTa root directory in Package Explorer panel in Eclipse and select 'Run as' > 'Maven install'.
-
+1. (If you are also working on RiTaJS) In terminal, run `ln -s /path/to/ritajs js` from rita folder. An alias of RiTaJS will be created in your rita folder.
+If you have it right, when you build, it should say:
+```
+[echo] Checking for rita.js...
+     [echo] "RiTaJS found..."
+include.js:
+     [echo] Copying js files ...
+```
 
 #### How to build RiTa from source?
 
