@@ -95,7 +95,7 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 ##### RiTaJS
 
-1. In terminal, run `gulp test`
+1. First build the project: `gulp build`, then do `gulp test`
 
 #### How do I create a new release?
 pending
