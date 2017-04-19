@@ -57,17 +57,19 @@ The name comes from the old Norse, meaning to mark, scratch, or scribble.
 
 #### What is the usual workflow for developers?
 
-**Working on Known issues**
+**Working on Known issues**  
+
 The most common task is working on a test case in KnownIssues-tests.
-(RiTa/java/rita/test/KnownIssuesTest.java or RiTaJS/test/KnownIssues-tests.js)
+(`RiTa/java/rita/test/KnownIssuesTest.java` or `RiTaJS/test/KnownIssues-tests.js`)
 
 In most of the cases, the same issue is valid for both JAVA and JS. You can start fixing the issue either from JAVA or JS, and make sure to make the same changes later to the other one. 
 
 After fixing the issue, please remove the test case from KnownIssues-tests and place it to a proper location in another corresponding test file. 
 
-**Working on rita dictionary**
-Please always change the dictionary in RiTaJS/src/rita_dict.js
-You can update the changes to java by running scripts/update-dict.sh in RiTa
+**Working on rita dictionary**  
+
+Please always change the dictionary in `RiTaJS/src/rita_dict.js`
+You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 #### How do I run the tests?
 
