@@ -1,5 +1,7 @@
 ## Welcome to the RiTa FAQ!
 
+### General
+
 * [What is RiTa?](#)
 * [How to install RiTa?](#)
 * [Why is it called RiTa?](#)
