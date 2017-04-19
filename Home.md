@@ -30,6 +30,9 @@ The name comes from the old Norse, meaning to mark, scratch, or scribble.
 
 <!-- Developers -->
 
+-----------
+
+
 #### How to build RiTa from source?
 pending
 
