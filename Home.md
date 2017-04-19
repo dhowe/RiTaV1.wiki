@@ -85,8 +85,7 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 1. Navigate to the RiTa/resources directory and right-click on 'build.xml'
 
 1. Select 'Run as' > 'Ant Build' to compile and run the tests in JUnit.
-#### How do I create a new release?
-pending
+
 
 #### How do I test a new release?
 
