@@ -1,7 +1,7 @@
-###Welcome to the RiTa FAQ!
+### Welcome to the RiTa FAQ!
 
-####For Users
+#### For Users
 
-####For Developers
+#### For Developers
 
 
