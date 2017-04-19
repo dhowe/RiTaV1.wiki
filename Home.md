@@ -1,7 +1,5 @@
 ### Welcome to the RiTa FAQ!
 
-### General
-
 * [What is RiTa?](#)
 * [How do I install RiTa for ...?](http://rednoise.org/rita/quickstart.php)
 * [On what platform/language/environment can I use RiTa?](#)
