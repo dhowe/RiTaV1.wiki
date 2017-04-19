@@ -52,8 +52,6 @@ include.js:
 
 #### How to build RiTa from source?
 
-##### JAVA  
-
 1. In the Eclipse menu, select 'Window' > 'Show View' -> 'Ant
 
 1. Click the 'Add buildfile' button to add a buildfile in the newly added Ant panel, and navigate to RiTa/resources/build.xml
@@ -64,10 +62,6 @@ include.js:
 
 1. When the build is complete, project resources can be found in RiTa/dist
 
-##### RiTaJS
-
-1. In terminal, run `gulp build`
-1. When the build is complete, project resources can be found in RiTaJS/dist
 
 #### What is the usual workflow for developers?
 
@@ -87,15 +81,9 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 #### How do I run the tests?
 
-##### JAVA
 
 1. Navigate to the RiTa/resources directory and right-click on 'build.xml'
 
 1. Select 'Run as' > 'Ant Build' to compile and run the tests in JUnit.
-
-##### RiTaJS
-
-1. First build the project: `gulp build`, then do `gulp test`
-
 #### How do I create a new release?
 pending
