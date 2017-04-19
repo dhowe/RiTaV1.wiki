@@ -32,18 +32,40 @@ The name comes from the old Norse, meaning to mark, scratch, or scribble.
 
 -----------
 
+#### How should I setup my development environment?
+
+1. Download and install Eclipse for Java.
+1. In the Eclipse menu, select 'File' > 'Import...'
+1. In the 'Import Window' select 'Git' > 'Projects from Git', then press Next.
+1. Select 'Clone URI' > then Next and copy and paste the 'HTTPS clone URL' https://github.com/dhowe/RiTa.git from RiTa's Github page into the URI field.
+1. Press Next to proceed with the default master branch or (optionally) configure the project directory.
+1. Press Next and select 'Import existing projects' to finish.
+1. Right click on 'pom.xml' from RiTa root directory in Package Explorer panel in Eclipse and select 'Run as' > 'Maven install'.
+
 
 #### How to build RiTa from source?
-pending
+
+1. In the Eclipse menu, select 'Window' > 'Show View' -> 'Ant
+
+1. Click the 'Add buildfile' button to add a buildfile in the newly added Ant panel, and navigate to RiTa/resources/build.xml
+
+1. Click to expand the 'RiTa' menu and reveal the various tasks, then double-click 'build' (or run $ cd RiTa/resources && ant build from the terminal)
+
+1. (Optional) Ignore this step if you are on Mac or step 9a to c if you are on Windows, install ant and use cygwin to run the command $ cd RiTa/resources && ant build.
+
+1. When the build is complete, project resources can be found in RiTa/dist
 
 #### What is the usual workflow for developers?
 pending
 
-#### How should I setup my development environment?
-pending
+
+
 
 #### How do I run the tests?
-pending
+
+1. Navigate to the RiTa/resources directory and right-click on 'build.xml'
+
+1. Select 'Run as' > 'Ant Build' to compile and run the tests in JUnit.
 
 #### How do I create a new release?
 pending
