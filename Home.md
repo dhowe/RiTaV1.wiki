@@ -9,10 +9,10 @@
 
 ### For Developers
 
-* [How to build RiTa from source?](#)
+* [How to build RiTa from source?](#how-to-build-rita-from-source)
 * [How do I build docs?](#how-do-i-build-docs)
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
-* [How should I setup my development environment?](#)
+* [How should I setup my development environment?](#how-should-i-setup-my-development-environment)
 * [How do I run the tests?](#how-do-i-run-the-tests)
 * [How do I test a new release?](#how-do-i-test-a-new-release)
 
@@ -59,10 +59,13 @@ include.js:
 
 1. Click to expand the 'RiTa' menu and reveal the various tasks, then double-click 'build' (or run $ cd RiTa/resources && ant build from the terminal)
 
-1. (Optional) Ignore this step if you are on Mac or step 9a to c if you are on Windows, install ant and use cygwin to run the command $ cd RiTa/resources && ant build.
+1. (Optional) Ignore this step if you are on Mac or step 9a to c if you are on Windows, install ant and use cygwin to run the command `$ cd RiTa/resources && ant build`.
 
 1. When the build is complete, project resources can be found in RiTa/dist
 
+#### How do I build docs?
+
+You can build the docs either by running `$ cd RiTa/resources && ant build` or `$ cd RiTa/resources && ant make.docs`.
 
 #### What is the usual workflow for developers?
 
