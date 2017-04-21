@@ -65,7 +65,7 @@ include.js:
 
 #### How do I build docs?
 
-You can build the docs either by running `$ cd RiTa/resources && ant build` or `$ cd RiTa/resources && ant make.docs`.
+You can build the docs either by running `$ cd RiTa/resources && ant build` or <br>`$ cd RiTa/resources && ant make.docs`.
 
 #### What is the usual workflow for developers?
 
