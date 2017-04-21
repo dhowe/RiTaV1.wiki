@@ -10,6 +10,7 @@
 ### For Developers
 
 * [How to build RiTa from source?](#)
+* [How do I build docs?](#how-do-i-build-docs)
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
 * [How should I setup my development environment?](#)
 * [How do I run the tests?](#how-do-i-run-the-tests)
