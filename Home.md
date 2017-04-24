@@ -93,4 +93,36 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 #### How do I test a new release?
 
-pending
+This needs to be done _prior_ to any release being made public...
+### Testing a RiTa release
+- [ ] Step carefully through all 'quickstart' installation [instructions](http://rednoise.org/rita/quickstart.php)
+- [ ] Download lib from [npm](https://www.npmjs.com/package/rita) and test instructions on npm README
+- [ ] Test installation of RiTa in current Processing (now 3.x) 
+- [ ] Download from the library tool within the Processing IDE
+- [ ] Manually install from the [RiTa download page](http://rednoise.org/rita/download.php)
+- [ ] Check that processing library tool is prompting for update if older rita exists
+- [ ] Verify the existence of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
+
+- Run each of the RiTa [examples](http://rednoise.org/rita/examples.php) on each of the platforms:
+  #### JavaScript
+- [ ] In the browser (Chrome/Firefox)
+- [ ] In the browser with browserify (tiny)
+- [ ] In the browser with bower (tiny)
+- [ ] In the browser with p5.js (tiny)
+  #### Java
+- [ ] In Processing
+- [ ] As a standalone Java program (jar)
+- [ ] In Processing for android
+- [ ] As a standalone Android app (jar)
+  &nbsp; 
+- [ ] Test each JavaScript example with no lexicon, using rita.js, rather than rita-full.js (some will not run)
+- [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
+  &nbsp; 
+
+ ### Testing RiTa website: http://rednoise.org/rita/ 
+
+- [ ] Check and fix errors in the console tab of developer tools for each page 
+- [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
+-  ...
+
+&nbsp;  
