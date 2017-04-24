@@ -93,7 +93,7 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 #### How do I test a new release?
 
-This needs to be done _prior_ to any release being made public...
+- This needs to be done _prior_ to any release being made public...
 ### Testing a RiTa release
 - [ ] Step carefully through all 'quickstart' installation [instructions](http://rednoise.org/rita/quickstart.php)
 - [ ] Download lib from [npm](https://www.npmjs.com/package/rita) and test instructions on npm README
