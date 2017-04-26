@@ -84,45 +84,44 @@ Please always change the dictionary in `RiTaJS/src/rita_dict.js`
 You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 #### How do I run the tests?
+- [ ] Step carefully through all 'quickstart' installation [instructions]
+(http://rednoise.org/rita/quickstart.php)
+- [ ] Go through [WordNet README file](https://github.com/dhowe/RiTa/blob/master/README.WordNet.md)
+- [ ] Go through [Android README file](https://github.com/dhowe/RiTa/blob/master/README.android.md)
 
 
-1. Navigate to the RiTa/resources directory and right-click on 'build.xml'
-
-1. Select 'Run as' > 'Ant Build' to compile and run the tests in JUnit.
-
-
-#### How do I test a new release?
-
-- This needs to be done _prior_ to any release being made public...
-### Testing a RiTa release
-- [ ] Step carefully through all 'quickstart' installation [instructions](http://rednoise.org/rita/quickstart.php)
-- [ ] Download lib from [npm](https://www.npmjs.com/package/rita) and test instructions on npm README
-- [ ] Test installation of RiTa in current Processing (now 3.x) 
-- [ ] Download from the library tool within the Processing IDE
-- [ ] Manually install from the [RiTa download page](http://rednoise.org/rita/download.php)
-- [ ] Check that processing library tool is prompting for update if older rita exists
-- [ ] Verify the existence of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
-
+### Before release 
 - Run each of the RiTa [examples](http://rednoise.org/rita/examples.php) on each of the platforms:
-  #### JavaScript
-- [ ] In the browser (Chrome/Firefox)
-- [ ] In the browser with browserify (tiny)
-- [ ] In the browser with bower (tiny)
-- [ ] In the browser with p5.js (tiny)
-  #### Java
+
+#### JavaScript
+- [ ] In the browser with dom (Chrome/Firefox)
+- [ ] In the browser with browserify (manually update npm module)
+- [ ] In the browser with p5.js
+- [ ] Test 'Analysis' and 'RandomRhymes' examples with no lexicon, using rita.js, rather than rita-full.js and verify that the correct warning message is shown
+ 
+#### Java
 - [ ] In Processing
 - [ ] As a standalone Java program (jar)
-- [ ] In Processing for android
+- [ ] In Processing for Android
 - [ ] As a standalone Android app (jar)
-  &nbsp; 
-- [ ] Test each JavaScript example with no lexicon, using rita.js, rather than rita-full.js (some will not run)
-- [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
+(Ignore the example: ReplaceableWriting for Android tests)
   &nbsp; 
 
- ### Testing RiTa website: http://rednoise.org/rita/ 
+ #### Testing RiTa website: http://rednoise.org/rita/ 
 
 - [ ] Check and fix errors in the console tab of developer tools for each page 
 - [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
--  ...
+
+### Post release
+- [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
+- [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
+- [ ] Test RiTa In the browser via `bower install`
+- [ ] Test RiTa In the browser via [browserify instructions](https://github.com/dhowe/RiTaJS#with-browserify-and-npm)
+- [ ] Download from the library tool within the Processing IDE
+- [ ] Check that processing library tool is prompting for update if older rita exists
+- [ ] Verify the version # on [RiTa downloads page](http://rednoise.org/rita/download.php)
+- [ ] Verify 3 new versions (6 including minified) exist on [RiTa downloads](http://rednoise.org/rita/download.php)
+- [ ] Verify the existence and version # of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
+- [ ] Verify the existence and version # of the [rita.txt file on rednoise](http://rednoise.org/rita/rita.txt)
 
 &nbsp;  
