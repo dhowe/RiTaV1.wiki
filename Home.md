@@ -90,7 +90,7 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 - [ ] Go through [Android README file](https://github.com/dhowe/RiTa/blob/master/README.android.md)
 
 
-**Before release **
+**Before release**
 - Run each of the RiTa [examples](http://rednoise.org/rita/examples.php) on each of the platforms:
 
 _JavaScript_
