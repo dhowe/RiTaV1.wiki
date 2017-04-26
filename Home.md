@@ -90,16 +90,16 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 - [ ] Go through [Android README file](https://github.com/dhowe/RiTa/blob/master/README.android.md)
 
 
-### Before release 
+####### Before release 
 - Run each of the RiTa [examples](http://rednoise.org/rita/examples.php) on each of the platforms:
 
-#### JavaScript
+_JavaScript_
 - [ ] In the browser with dom (Chrome/Firefox)
 - [ ] In the browser with browserify (manually update npm module)
 - [ ] In the browser with p5.js
 - [ ] Test 'Analysis' and 'RandomRhymes' examples with no lexicon, using rita.js, rather than rita-full.js and verify that the correct warning message is shown
  
-#### Java
+_Java_
 - [ ] In Processing
 - [ ] As a standalone Java program (jar)
 - [ ] In Processing for Android
@@ -107,12 +107,12 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 (Ignore the example: ReplaceableWriting for Android tests)
   &nbsp; 
 
- #### Testing RiTa website: http://rednoise.org/rita/ 
+_Testing [RiTa website](http://rednoise.org/rita/)_ 
 
 - [ ] Check and fix errors in the console tab of developer tools for each page 
 - [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
 
-### Post release
+####### Post release
 - [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
 - [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
 - [ ] Test RiTa In the browser via `bower install`
