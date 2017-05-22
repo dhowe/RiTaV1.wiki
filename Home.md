@@ -113,6 +113,8 @@ _Testing [RiTa website](http://rednoise.org/rita/)_
 - [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
 
 **Post release**
+Pay attention to any error or warning message during the process:
+
 - [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
 - [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
 - [ ] Test RiTa In the browser via `bower install`
