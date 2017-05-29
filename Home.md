@@ -13,7 +13,6 @@
 * [How do I build docs?](#how-do-i-build-docs)
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
 * [How should I setup my development environment?](#how-should-i-setup-my-development-environment)
-* [How do I run the tests?](#how-do-i-run-the-tests)
 * [How do I test a new release?](#how-do-i-test-a-new-release)
 
 -----------
@@ -83,12 +82,11 @@ After fixing the issue, please remove the test case from KnownIssues-tests and p
 Please always change the dictionary in `RiTaJS/src/rita_dict.js`
 You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
-#### How do I run the tests?
+#### How do I test a new release?
 - [ ] Step carefully through all 'quickstart' installation [instructions]
 (http://rednoise.org/rita/quickstart.php)
 - [ ] Go through [WordNet README file](https://github.com/dhowe/RiTa/blob/master/README.WordNet.md)
 - [ ] Go through [Android README file](https://github.com/dhowe/RiTa/blob/master/README.android.md)
-
 
 **Before release**
 - Run each of the RiTa [examples](http://rednoise.org/rita/examples.php) on each of the platforms:
