@@ -99,10 +99,10 @@ _JavaScript_
  
 _Java_
 - [ ] In Processing
+- [ ] In Processing for Android (Ignore the example: ReplaceableWriting for Android tests)
 - [ ] As a standalone Java program (jar)
-- [ ] In Processing for Android
 - [ ] As a standalone Android app (jar)
-(Ignore the example: ReplaceableWriting for Android tests)
+
   &nbsp; 
 
 _Testing [RiTa website](http://rednoise.org/rita/)_ 
