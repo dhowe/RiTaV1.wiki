@@ -93,7 +93,6 @@ You can update the changes to JAVA by running `scripts/update-dict.sh` in RiTa
 
 _JavaScript_
 - [ ] In the browser with dom (Chrome/Firefox)
-- [ ] In the browser with browserify (manually update npm module)
 - [ ] In the browser with p5.js
 - [ ] Test 'Analysis' and 'RandomRhymes' examples with no lexicon, using rita.js, rather than rita-full.js and verify that the correct warning message is shown
  
