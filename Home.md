@@ -113,7 +113,6 @@ _Testing [RiTa website](http://rednoise.org/rita/)_
 Pay attention to any error or warning message during the process:
 - [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
 - [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
-- [ ] Test RiTa In the browser via `bower install`
 - [ ] Test RiTa In the browser via [browserify instructions](https://github.com/dhowe/RiTaJS#with-browserify-and-npm)
 - [ ] Download from the library tool within the Processing IDE
 - [ ] Check that processing library tool is prompting for update if older rita exists
@@ -121,5 +120,4 @@ Pay attention to any error or warning message during the process:
 - [ ] Verify 3 new versions (6 including minified) exist on [RiTa downloads](http://rednoise.org/rita/download.php)
 - [ ] Verify the existence and version # of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
 - [ ] Verify the existence and version # of the [rita.txt file on rednoise](http://rednoise.org/rita/rita.txt)
-- [ ] Verify the version # of RiTa in bower.json, package.json
 &nbsp;  
