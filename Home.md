@@ -120,5 +120,5 @@ Pay attention to any error or warning message during the process:
 - [ ] Verify 3 new versions (6 including minified) exist on [RiTa downloads](http://rednoise.org/rita/download.php)
 - [ ] Verify the existence and version # of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
 - [ ] Verify the existence and version # of the [rita.txt file on rednoise](http://rednoise.org/rita/rita.txt)
-- [ ] Verify that both download links work: [rita.zip](http://rednoise.org/rita/download/rita.zip) and [RiTa.zip](http://rednoise.org/rita/download/RiTa.zip)
+- [ ] Verify that both download links work: [rita.zip](http://rednoise.org/rita/rita.zip) and [RiTa.zip](http://rednoise.org/rita/rita.zip)
 &nbsp;  
