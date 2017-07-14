@@ -1,7 +1,7 @@
 ### Welcome to the RiTa FAQ!
 
-* [What is RiTa?](#)
-* [Why is it called RiTa?](#)
+* [What is RiTa?](#what-is-rita)
+* [Why is it called RiTa?](#why-is-it-called-rita)
 * [How do I install RiTa for ...?](http://rednoise.org/rita/quickstart.php)
 * [On what platform/language/environment can I use RiTa?](#)
 * [Does RiTa use machine learning techniques?](#)
