@@ -27,7 +27,7 @@ RiTa is a software toolkit for computational or generative literature. It provid
 The name comes from the old Norse, meaning to mark, scratch, or scribble.
 
 
-#### On what platform/language/environment can I use RiTa?
+#### On what platform or language or environment can I use RiTa?
 RiTa is implemented in both Java and JavaScript and runs in a number of popular programming environments including Android, Processing, Node, and p5.js.
 
 
