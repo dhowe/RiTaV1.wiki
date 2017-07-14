@@ -4,9 +4,9 @@
 * [Why is it called RiTa?](#why-is-it-called-rita)
 * [How do I install RiTa for ...?](http://rednoise.org/rita/quickstart.php)
 * [On what platform/language/environment can I use RiTa?](#)
-* [Does RiTa use machine learning techniques?](#)
-* [But wouldn’t machine-learning approaches be better?](#)
-* [What does RiTa's heuristic approach mean for the toolkit?](#)
+* [Does RiTa use machine learning techniques?](#on-what-platformlanguageenvironment-can-i-use-rita)
+* [But wouldn’t machine-learning approaches be better?](#but-wouldnt-machine-learning-ml-approaches-do-better)
+* [What does RiTa's heuristic approach mean for the toolkit?](#what-does-ritas-heuristic-approach-mean-for-the-toolkit)
 
 ### For Developers
 
