@@ -7,8 +7,9 @@
 * [Does RiTa use machine learning techniques?](#does-rita-use-machine-learning-techniques)
 * [But wouldn’t machine-learning approaches be better?](#but-wouldnt-machine-learning-ml-approaches-do-better)
 * [What does RiTa's heuristic approach mean for the toolkit?](#what-does-ritas-heuristic-approach-mean-for-the-toolkit)
-
-### For Developers
+* [Are there any simple tutorials I can go through?](#https://rednoise.org/rita/tutorial)
+* [Are there any simple examples I can see?](#https://rednoise.org/rita/examples)
+* [Where can I find other works using RiTa?](#https://rednoise.org/rita/gallery)
 
 * [How to build RiTa from source?](#how-to-build-rita-from-source)
 * [How do I build the documentation?](#how-do-i-build-docs)
