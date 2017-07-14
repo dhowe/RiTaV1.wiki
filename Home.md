@@ -11,6 +11,7 @@
 * [Are there any simple examples I can see?](https://rednoise.org/rita/examples)
 * [Where can I find other works using RiTa?](https://rednoise.org/rita/gallery)
 
+### For Developers
 * [How to build RiTa from source?](#how-to-build-rita-from-source)
 * [How do I build the documentation?](#how-do-i-build-docs)
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
