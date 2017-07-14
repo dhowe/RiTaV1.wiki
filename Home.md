@@ -32,16 +32,16 @@ RiTa is implemented in both Java and JavaScript and runs in a number of popular 
 
 
 #### Does RiTa use machine learning techniques?
-No. RiTa is a set of specific heuristic solutions to a constrained set of natural language concerns. Each algorithm is carefully hand-crafted to handle the complexities of the English language. During the years of writing and improving the library, I have learned a great deal about these complexities and now understand the language (and context-sensitive languages in general) in a way I did not imagine at the start.
+No. RiTa is a set of specific heuristic solutions to a constrained set of natural language concerns. Each algorithm is carefully hand-crafted to handle the complexities of the English language. During the years of writing and improving the library, I have learned a great deal about these complexities and now understand the English language (and context-sensitive languages in general) in a way I did not imagine at the start.
 
 
 #### What does RiTa's heuristic approach mean for the toolkit?
-The short answer is that the library will remain small, fast, and transparent (it should always be relatively clear to other coders what it is doing and why). On the other hand, it will be difficult to extend to other languages. Also, there are tasks for which no good heuristic solutions have been found (this is both a shortcoming and an opportunity), and as such they are absent here.
+The short answer is that the library will remain small, fast, and perhaps most importantly, transparent: it should be relatively clear to other coders what it is doing and why). On the other hand, it will be difficult (though not impossible) to extend to other languages. Also, there are tasks for which no good heuristic solutions have been found (this is both a shortcoming and an opportunity), and as such they are absent in RiTa.
 
 
-#### But wouldn’t big-data/machine-learning approaches do better? 
-Yes, such approaches might well be more successful at some of the specific tasks performed by RiTa. However, as an author I am interested in more than just performance. I want RiTa to be approachable by as large/diverse set of users as possible. I also want it to be small and fast, so that it can run in the browser, and in as wide a range of other environments as possible, and I don’t want to require vast amounts of training data… 
-  Perhaps most importantly, as an author, I want to gain an understanding of the domain in which I work, and machine-learning approaches do not, and likely will not, provide this. The most successful ML model tells us very little about the domain we are investigating, even though it may produce highly accurate results. And this is not fully satisfactory to me as a creative practitioner… 
+#### But wouldn’t machine-learning (ML) approaches do better? 
+Yes, such ML might well be more successful at some of the specific tasks performed by RiTa. However, as an author I am  not only interested performance. I want RiTa to be approachable by as large and diverse a set of users as possible. I also want it to be small and fast, so that it can run in the browser, and in as wide a range of other environments as possible, and I don’t want to require vast amounts of training data… 
+  Perhaps most importantly, as an author, I want to gain an understanding of the domain in which I work, and machine-learning approaches do not, at least not thus far, provide this. The most successful ML model tells us very little about the domain we are investigating, even though it may produce highly accurate results. And this is not satisfactory to me as a practitioner… 
 
 
 
