@@ -8,8 +8,6 @@
 * [But wouldn’t machine-learning approaches be better?](#)
 * [What does RiTa's heuristic approach mean for the toolkit?](#)
 
-<br>
-
 ### For Developers
 
 * [How to build RiTa from source?](#how-to-build-rita-from-source)
