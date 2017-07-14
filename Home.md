@@ -9,7 +9,7 @@
 * [What does RiTa's heuristic approach mean for the toolkit?](#what-does-ritas-heuristic-approach-mean-for-the-toolkit)
 * [Are there any simple tutorials I can go through?](https://rednoise.org/rita/tutorial)
 * [Are there any simple examples I can see?](https://rednoise.org/rita/examples)
-* [Where can I find other works using RiTa?](https://rednoise.org/rita/gallery)
+* [Where can I find other works using RiTa?](https://rednoise.org/rita/gallery.php)
 
 ### For Developers
 * [How to build RiTa from source?](#how-to-build-rita-from-source)
