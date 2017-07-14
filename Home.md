@@ -11,7 +11,7 @@
 ### For Developers
 
 * [How to build RiTa from source?](#how-to-build-rita-from-source)
-* [How do I build docs?](#how-do-i-build-docs)
+* [How do I build the documentation?](#how-do-i-build-docs)
 * [What is the usual workflow for developers?](#what-is-the-usual-workflow-for-developers)
 * [How should I setup my development environment?](#how-should-i-setup-my-development-environment)
 * [How do I test a new release?](#how-do-i-test-a-new-release)
