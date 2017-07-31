@@ -1,7 +1,7 @@
 ### Welcome to the RiTa FAQ!
 
 * [What is RiTa?](#what-is-rita)
-* [Why is it called RiTa?](#why-is-it-called-rita)a
+* [Why is it called RiTa?](#why-is-it-called-rita)
 * [How do I install RiTa for ...?](http://rednoise.org/rita/quickstart.php)
 * [On what platform/language/environment can I use RiTa?](#on-what-platform-or-language-or-environment-can-i-use-rita)
 * [Does RiTa use machine learning techniques?](#does-rita-use-machine-learning-techniques)
@@ -42,7 +42,9 @@ No. RiTa is a set of heuristic solutions to a constrained set of natural languag
 The short answer is that the library will remain small, fast, and perhaps most importantly, transparent -- it should be relatively clear to other coders what it is doing and why. On the other hand, it will be difficult (though not impossible) to extend to other languages, as this would require extensive knowledge of both the target language and the RiTa code itself. Finally there are tasks for which no good heuristic solutions have been found (this is both a shortcoming and an opportunity), and as such they are absent in the toolkit.
 
 #### But wouldn’t machine-learning (ML) approaches do better? 
-Yes, ML techniques may well be more successful at some of the specific tasks performed by RiTa. However, as an author I am not only interested in performance. I want RiTa to be approachable (and understandable) for as large and diverse a set of users as possible. I also want it to be small and fast, so that it can run in as wide a range of environments as possible (including the browser). Perhaps more importantly, I would argue that creative tools should not only be useful, but should help us to better understand the specific domain in which we work. For RiTa, this means that users and developers should also always be learning about aesthetically-oriented language, not only about neural networks or optimization. The most successful ML models, thus far at least, have been able to tell us very little about the domain under investigation.
+Yes, ML techniques may well be more successful at some of the specific tasks performed by RiTa. However, as an author I am not only interested in performance. I want RiTa to be approachable (and understandable) for as large and diverse a set of users as possible. I also want it to run in as wide a range of environments as possible, including the browser, which is still the best way we have of quickly sharing work. Perhaps more importantly, I would argue that creative tools should not only be useful, but should help us to better understand the domain in which we work. For RiTa, this means that users and developers should also always be learning about aesthetically-oriented language, not only about neural networks or optimization. The most successful ML models, thus far at least, have been able to tell us very little about the domain under investigation.
+
+
 
 
 <!-- Developers -->
