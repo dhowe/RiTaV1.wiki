@@ -121,7 +121,7 @@ _Java_
 - [ ] As a standalone Java program (jar)
 - [ ] As a standalone Android app (jar)
 
-**Post release**
+**Post release**  
 Pay attention to any error or warning message during the process:
 - [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
 - [ ] Test the npm/runkit example here: https://runkit.com/npm/rita 
