@@ -121,13 +121,6 @@ _Java_
 - [ ] As a standalone Java program (jar)
 - [ ] As a standalone Android app (jar)
 
-  &nbsp; 
-
-_Testing [RiTa website](http://rednoise.org/rita/)_ 
-
-- [ ] Check and fix errors in the console tab of developer tools for each page 
-- [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
-
 **Post release**
 Pay attention to any error or warning message during the process:
 - [ ] Install RiTa via `npm install` and test instructions on npm [README page](https://www.npmjs.com/package/rita#in-nodejs)
@@ -140,4 +133,9 @@ Pay attention to any error or warning message during the process:
 - [ ] Verify the existence and version # of the [RiTa lib on cdnjs](https://cdnjs.com/libraries/rita/)
 - [ ] Verify the existence and version # of the [rita.txt file on rednoise](http://rednoise.org/rita/rita.txt)
 - [ ] Verify that both download links work: [rita.zip](http://rednoise.org/rita/rita.zip) and [RiTa.zip](http://rednoise.org/rita/rita.zip)
-&nbsp;  
+  &nbsp; 
+
+_Testing [RiTa website](http://rednoise.org/rita/)_ 
+
+- [ ] Check and fix errors in the console tab of developer tools for each page 
+- [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
