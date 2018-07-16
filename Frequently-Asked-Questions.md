@@ -138,4 +138,4 @@ Pay attention to any error or warning message during the process:
 _Testing [RiTa website](http://rednoise.org/rita/)_ 
 
 - [ ] Check and fix errors in the console tab of developer tools for each page 
-- [ ] Check links (with a [link-checker](https://validator.w3.org/checklink)) and fix any errors  
+- [ ] Check links (with a [link-checker](https://www.deadlinkchecker.com/website-dead-link-checker.asp)) and fix any errors  
